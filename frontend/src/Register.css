@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#3b82f6);
+    min-height:100vh;
+}
+
+.register-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.register-card{
+    width:100%;
+    max-width:420px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:18px;
+    padding:40px 35px;
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+.register-card h2{
+    color:#fff;
+    text-align:center;
+    margin-bottom:8px;
+    font-size:30px;
+    font-weight:700;
+}
+
+.subtitle{
+    text-align:center;
+    color:#dbeafe;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group input{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.18);
+    color:#fff;
+    font-size:16px;
+    transition:.3s;
+}
+
+.input-group input::placeholder{
+    color:#e2e8f0;
+}
+
+.input-group input:focus{
+    background:rgba(255,255,255,.25);
+    box-shadow:0 0 0 3px rgba(255,255,255,.15);
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+.message{
+    text-align:center;
+    color:#fef08a;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.login-link{
+    margin-top:25px;
+    text-align:center;
+    color:#e2e8f0;
+}
+
+.login-link a{
+    color:#fff;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.login-link a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:480px){
+
+    .register-card{
+        padding:30px 20px;
+    }
+
+    .register-card h2{
+        font-size:26px;
+    }
+
+}
